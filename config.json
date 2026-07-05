@@ -1,0 +1,14 @@
+{
+  "app": { "name": "Golang Modular Monolith" },
+  "web": { "port": 8080, "prefork": false },
+  "database": {
+    "host": "localhost",
+    "port": 3306,
+    "username": "root",
+    "password": "",
+    "name": "modular_monolith",
+    "pool": { "idle": 5, "max": 100, "lifetime": 300 }
+  },
+  "jwt": { "secret": "your-secret-key-change-me", "expired_hours": 72 },
+  "log": { "level": 5 }
+}
